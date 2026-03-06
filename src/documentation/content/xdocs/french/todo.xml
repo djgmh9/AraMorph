@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE document PUBLIC "-//APACHE//DTD Documentation V1.2//EN" "http://apache.org/forrest/dtd/document-v12.dtd">
+<document xml:lang="fr"> 
+  <header> 
+    <title>Ce qu'il reste à faire</title> 
+  </header> 
+  <body> 
+    <p>A rédiger mais une liste est disponible dans le fichier <fork href="http://savannah.nongnu.org/cgi-bin/viewcvs/aramorph/aramorph/README.TXT?rev=HEAD&amp;content-type=text/vnd.viewcvs-markup"><code>README.TXT</code></fork>.</p>
+  </body>
+</document>
