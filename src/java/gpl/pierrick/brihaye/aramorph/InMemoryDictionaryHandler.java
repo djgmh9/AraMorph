@@ -139,7 +139,8 @@ class InMemoryDictionaryHandler {
 	}
 	
 	/** Whether or not the prefix/stem combination is possible.
-	 * @param AB The prefix and stem combination.
+	 * @param A The prefix and stem combination.
+	 * @param B The prefix and stem combination.
 	 * @return The result
 	 */
 	protected static boolean hasAB(String A, String B) {
@@ -147,7 +148,8 @@ class InMemoryDictionaryHandler {
 	}
 	
 	/** Whether or not the prefix/suffix combination is possible.
-	 * @param AC The prefix and suffix combination.
+	 * @param A The prefix and suffix combination.
+	 * @param C The prefix and suffix combination.
 	 * @return The result
 	 */
 	protected static boolean hasAC(String A, String C) {
@@ -155,7 +157,8 @@ class InMemoryDictionaryHandler {
 	}
 	
 	/** Whether or not the stem/suffix combination is possible.
-	 * @param BC The stem and suffix combination.
+	 * @param B The stem and suffix combination.
+	 * @param C The stem and suffix combination.
 	 * @return The result
 	 */
 	protected static boolean hasBC(String B, String C) {
