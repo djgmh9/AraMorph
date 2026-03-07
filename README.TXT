@@ -1,3 +1,14 @@
+Note: This is the repo that I pulled from the old CVS repository of the project.
+To build:
+run build.bat jar
+or build.sh jar
+
+Then java -cp "[JAR];[lib\*]" [MainClass] [inputFile] [inputEncoding] [outputFile] [outputEncoding]
+For example: java -cp "D:\Projects\aramorph source code\aramorph\build\ArabicAnalyzer.jar;D:\Projects\aramorph source code\aramorph\lib\*" gpl.pierrick.brihaye.aramorph.AraMorph "D:\Projects\aramorph source code\aramorph\build\inFileExample.txt" UTF-8 "D:\Projects\aramorph source code\aramorph\build\outFile.txt" UTF-8
+
+End of Note.
+The following is the original README.TXT
+
 Arabic Analyzer for Java.
 
 This work is a Java port of the amazing Tim Buckwalter's Arabic Morphological Analyzer Version 1.0 (http://www.ldc.upenn.edu/Catalog/CatalogEntry.jsp?catalogId=LDC2002L49) originaly written in Perl.
