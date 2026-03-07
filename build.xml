@@ -39,7 +39,11 @@
 				<exclude name="**/*.java" unless="with.sources"/>							
 			</fileset>
 		</copy>
-        <jar basedir="${dist}/src" compress="true" jarfile="${dist}/ArabicAnalyzer.jar"/>		
+        <jar basedir="${dist}/src" compress="true" jarfile="${dist}/ArabicAnalyzer.jar">
+			<manifest>
+				<attribute name="Main-Class" value="gpl.pierrick.brihaye.aramorph.AraMorph"/>
+			</manifest>
+		</jar>
 	</target>
 	
     <target name="zip" depends="init" description="Creates a zip file containing the source files.">
